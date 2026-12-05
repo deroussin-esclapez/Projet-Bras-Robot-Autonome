@@ -50,7 +50,7 @@ J'ai préparé et lancé l'impression du nouveau bâti, ainsi que d'une pièce d
 
 Enfin, j'ai téléchargé Raspberry Pi Imager, puis j'ai installé le système d'exploitation sur la carte microSD de la Raspberry Pi.
 
-<img src="images/raspberry_imager.png" alt="Raspberry Pi Imager" width="50%">
+<img src="images/raspberry_imager0.png" alt="Raspberry Pi Imager" width="50%">
 
 *Figure 6 : écriture et vérification du système sur la carte microSD avec Raspberry Pi Imager*
 
