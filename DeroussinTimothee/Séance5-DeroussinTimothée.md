@@ -7,10 +7,14 @@
 
 ## Objectif de la séance
 
-Après l'impression du bâti lors de la dernière séance je me suis rendu compte de plusieurs problèmes :
+Après l'impression du bâti lors de la dernière séance je me suis rendu compte de plusieurs problèmes même si le moteur s'encastrait parfaitement :
 
 - le bâti était trop grand et trop haut, le bras avait donc un espace de travail trop limité.
 - il n'y avait pas de passage pour les câbles du moteur.
+
+<img src="images/bati_imprime.jpg" alt="Ancien bâti imprimé" width="50%">
+
+*Figure 2 : ancien bâti imprimé*
   
 L'objectif de cette séance était donc d'adapter le bâti du robot. Puis de refaire l'assemblage avec ce nouveau bâti.
 
