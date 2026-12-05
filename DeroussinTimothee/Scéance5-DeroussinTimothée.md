@@ -41,7 +41,6 @@ La base réduite a été assemblée avec les pièces du bras conçues par mon ca
 
 *Figure 4 : assemblage de la base réduite avec le bras*
 
-[Voir le modèle 3D de l'assemblage](modeles/assemblage1.stl)
 
 ## Bilan et suite
 
