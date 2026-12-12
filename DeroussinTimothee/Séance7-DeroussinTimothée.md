@@ -38,13 +38,13 @@ Avant de partir j'ai enregistré le partage de connexion de mon téléphone comm
 
 Nos servomoteurs fonctionnent en 7,4 V. Pour ce premier test, nous avons utilisé une alimentation de la salle réglée à 7 V, avec une limite de courant à 2 A pour protéger le montage.
 
-<img src="images/seance6_alim_labo.jpg" alt="Alimentation de laboratoire" width="50%">
+<img src="images/seance6_alim_labo.png" alt="Alimentation" width="50%">
 
 *Figure 1 : alimentation de laboratoire utilisée pour le test*
 
 J'ai réalisé le montage. Au repos, l'alimentation affiche environ 18 mA, ce qui confirme qu'il n'y a pas de court-circuit.
 
-<img src="images/seance6_montage_moteur.jpg" alt="Montage du moteur et de la carte URT-2" width="50%">
+<img src="images/seance6_montage_moteur.png" alt="Montage du moteur et de la carte URT-2" width="50%">
 
 *Figure 2 : montage du servomoteur avec la carte URT-2*
 
