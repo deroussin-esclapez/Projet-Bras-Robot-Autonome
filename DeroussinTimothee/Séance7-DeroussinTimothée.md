@@ -44,7 +44,7 @@ Nos servomoteurs fonctionnent en 7,4 V. Pour ce premier test, nous avons utilis�
 
 J'ai réalisé le montage. Au repos, l'alimentation affiche environ 18 mA, ce qui confirme qu'il n'y a pas de court-circuit.
 
-<img src="images/seance6_montage_moteur.png" alt="Montage du moteur et de la carte URT-2" width="50%">
+<img src="images/seance6_montage_moteur.png" alt="Montage du moteur et de la carte URT-2" >
 
 *Figure 2 : montage du servomoteur avec la carte URT-2*
 
