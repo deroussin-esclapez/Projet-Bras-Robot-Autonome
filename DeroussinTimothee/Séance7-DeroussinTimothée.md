@@ -52,6 +52,10 @@ J'ai réalisé le montage. Au repos, l'alimentation affiche environ 18 mA, ce qu
 
 J'ai écrit un programme Python avec claude (`code/test_moteur.py`). Il recherche les moteurs présents sur le bus, lit la position actuelle du moteur et effectue un petit aller-retour d'environ ±17°, puis revient à la position de départ.
 
+<img src="images/seance6_test_moteur.png" alt="résultat du test moteur" width="50%">
+
+*Figure 3 : résultat du test moteur*
+
 
 ## Bilan et suite
 
